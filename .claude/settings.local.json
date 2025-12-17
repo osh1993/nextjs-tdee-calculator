@@ -1,0 +1,7 @@
+{
+  "enabledMcpjsonServers": [
+    "shrimp-task-manager"
+  ],
+  "outputStyle": "default",
+  "enableAllProjectMcpServers": true
+}
